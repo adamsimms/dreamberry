@@ -42,7 +42,7 @@ Bachelard, Gaston (1994). *The Poetics of Space*. Beacon Press.
 
 - Zotero: [web](https://www.zotero.org/adamsimms/items/88JYJ8LZ) · `zotero://select/library/items/88JYJ8LZ`
 - URL: https://concordiauniversity.on.worldcat.org/search/detail/28423776
-- Tags: body, concordia-library, critical-research, dreamberry, glowberry, light-art, optional, phenomenology, round-2, theme:exhibition-encounter, theme:machine-as-presence, theory, tier-2
+- Tags: bakeapple, body, concordia-library, critical-research, dreamberry, light-art, optional, phenomenology, round-2, theme:exhibition-encounter, theme:machine-as-presence, theory, tier-2
 
 ### barthesCameraLucidaReflections1981
 
