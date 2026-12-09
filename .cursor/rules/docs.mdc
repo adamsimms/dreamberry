@@ -31,6 +31,7 @@ Allowed exceptions already in tree: `M3-BASELINE.md`, `M4-SIDECAR.md`, `M5-PLATF
 - **Work decision** (true whatever happens to any application): edit the brief or contract body in place, then add one dated line to its Decisions log saying what changed and where. Delete log lines a later change supersedes; git keeps the history.
 - **Proposal choice** (made for one call: room layout, what to include, how to pitch): never goes here. It lives with the application in the private studio repo. If the show is confirmed it becomes that show's plan there; it reaches these docs only if it holds beyond that show.
 - **Option or research** (a menu, a precedent, a finding): options go in the relevant section's shortlist; precedents go to Zotero as notes on the item.
+- **Open decision** (not made yet): a row in `docs/open-decisions.md`, created if missing. When it resolves, edit the brief body, add one dated line to its Decisions log and delete the row. Tasks that implement a decision stay in Issues.
 
 ## Writing rules
 
