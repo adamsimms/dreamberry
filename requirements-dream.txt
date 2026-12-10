@@ -3,7 +3,7 @@
 # Install: .venv/bin/pip install -r requirements-dream.txt
 
 torch>=2.3
-torchvision>=0.18
+torchvision>=0.29.2
 diffusers>=0.30
 transformers>=4.44
 accelerate>=0.33
