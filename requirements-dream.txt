@@ -5,7 +5,7 @@
 torch>=2.15.0
 torchvision>=0.18
 diffusers>=0.30
-transformers>=4.44
+transformers>=5.26.0
 accelerate>=0.33
 safetensors>=0.8.0
 huggingface_hub>=0.24
