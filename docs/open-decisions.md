@@ -4,7 +4,7 @@ Register of decisions that are still open in public. When something resolves, ed
 
 | ID | Topic | Status | Notes |
 |---|---|---|---|
-| OD-001 | Room 1 medium | Open | Unlocked until the material bake-off. A1 (HUB75 + frost) is being built first ([#77](https://github.com/adamsimms/dreamberry/issues/77), [#78](https://github.com/adamsimms/dreamberry/issues/78), [#79](https://github.com/adamsimms/dreamberry/issues/79)); A2 (sparse) not started. Shortlist in [DREAMBERRY-EXHIBITION.md](DREAMBERRY-EXHIBITION.md) section 6, bake-off in section 7. |
+| OD-001 | Room 1 medium | Open | Unlocked until the material bake-off. A1 (HUB75 + frost) is being built first ([#77](https://github.com/adamsimms/dreamberry/issues/77), [#78](https://github.com/adamsimms/dreamberry/issues/78), [#79](https://github.com/adamsimms/dreamberry/issues/79)); A2 (sparse) is deferred: previewed as sparse dots on the A1 panels, built only if that scores higher. Shortlist in [DREAMBERRY-EXHIBITION.md](DREAMBERRY-EXHIBITION.md) section 6, bake-off in section 7. |
 | OD-002 | Room 1 form | Open | A two-pane diptych or a single panel; leaning diptych, with upright panes. Both are tested at 12 panels in [#79](https://github.com/adamsimms/dreamberry/issues/79). Stays open until the bake-off. Window-sized either way. |
 | OD-003 | Sound in the exhibition | Open | Barely audible island fog and wind, or none. [DREAMBERRY-EXHIBITION.md](DREAMBERRY-EXHIBITION.md). |
 | OD-004 | Forgetting: how the arc ends | Open | Post-v1 mortality: train on Dreamberry outputs so the window softens and forgets, as a separate labeled adapter that never replaces v1 ([#24](https://github.com/adamsimms/dreamberry/issues/24)). End timing stays a variable with no hard calendar date. |

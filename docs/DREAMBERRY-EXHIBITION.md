@@ -183,4 +183,4 @@ One line per change, saying what changed and where. The body above is the curren
 
 **2026-11-02 (window-sized):** §4 Room 1, §5 to §7, §9: the work is window-sized, not an ~8 ft or ~10×12 ft wall; diptych or single panel stays open until the bake-off; sound added as an open question.
 
-**2026-12-20 (A1 prototype):** §7: A1 is 12 P5 panels as two upright panes of 96×128 px; one 5 mm pitch with software pixel blocks replaces swappable 5, 8 and 10 mm modules; target look is a soft glow with no visible pixel grid; the prototype plays a fixed set of stills offline. Form leans diptych and stays open (OD-002). A2 not started.
+**2026-12-20 (A1 prototype):** §7: A1 is 12 P5 panels as two upright panes of 96×128 px; one 5 mm pitch with software pixel blocks replaces swappable 5, 8 and 10 mm modules; target look is a soft glow with no visible pixel grid; the prototype plays a fixed set of stills offline. Form leans diptych and stays open (OD-002). A2 deferred: its optics are previewed as sparse dots (25 to 40 mm centres) on the A1 panels, and it is built only if that scores higher on the rubric.
