@@ -122,10 +122,10 @@ Same stills on **two** LED bodies first; score with the rubric. Fabric / e-ink l
 
 | Build | Size target | Prove |
 |-------|-------------|--------|
-| **A1 HUB75 + frost** | Start 1–2 panels (~12–25″ wide); window-sized | Campbell threshold via pitch + acrylic gap; pitchable prototype |
+| **A1 HUB75 + frost** | 12 P5 (64×32) panels on one Pi: two upright panes, each 96×128 px, 480×640 mm (18.9×25.2 in) | Soft glow with no visible pixel grid, via acrylic gap + frost; one pitch, with coarser pitches shown as software pixel blocks |
 | **A2 Sparse WS2812** | ~1 m² @ ~25–40 mm centers + diffusion/cups | Sculptural discrete light; slower build / fab help OK |
 
-**Playback (locked intent):** continuous **~1 hour crossfade** between successive dream stills (interpolate on the Pi; update the wall every ~1–2 s — not 60 fps video). Content from local stills / `current.webp` folder. The Pi is playback only, not an inference box: on-board models fight RAM bandwidth, thermals and the matrix driver, and a generic 512² still takes minutes. Dreaming stays on GPU (Modal).
+**Playback (locked intent):** continuous **~1 hour crossfade** between successive dream stills (interpolate on the Pi; update the wall every ~1–2 s — not 60 fps video). Content from local stills / `current.webp` folder; the A1 prototype plays a fixed set of stills with no network. The Pi is playback only, not an inference box: on-board models fight RAM bandwidth, thermals and the matrix driver, and a generic 512² still takes minutes. Dreaming stays on GPU (Modal).
 
 **Controller:** Raspberry Pi (already on hand) + `rpi-rgb-led-matrix` for HUB75; ESP32 + WLED *or* Pi for sparse. Montreal / 120 V North America power.
 
@@ -182,3 +182,5 @@ One line per change, saying what changed and where. The body above is the curren
 **2026-11-02 (Room 2 back to the work):** §4 Room 2 and §9 return to the July contract; one application's proposal (lineage prints, portrait, book, paper grammar) lives with that application.
 
 **2026-11-02 (window-sized):** §4 Room 1, §5 to §7, §9: the work is window-sized, not an ~8 ft or ~10×12 ft wall; diptych or single panel stays open until the bake-off; sound added as an open question.
+
+**2026-12-20 (A1 prototype):** §7: A1 is 12 P5 panels as two upright panes of 96×128 px; one 5 mm pitch with software pixel blocks replaces swappable 5, 8 and 10 mm modules; target look is a soft glow with no visible pixel grid; the prototype plays a fixed set of stills offline. Form leans diptych and stays open (OD-002). A2 not started.
