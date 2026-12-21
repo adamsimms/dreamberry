@@ -5,6 +5,7 @@ semver — this file tracks shipping notes.
 
 ## Unreleased
 
+- **Media folder names:** `02-STUDIES` is now `MOCKUPS` and `03-TESTS` is now `TESTS`. Scripts write to `$MEDIA_DIR/TESTS/<YYYY-MM>-<NAME>/`.
 - **Media folder:** dial sweeps, the night A/B and the M3 eval write to `$MEDIA_DIR/03 TESTS/<YYYY-MM> <name>/` (synced Drive) when set. `data/raw/` is fetched on demand (`scripts/download_images.py`).
 - **Docs:** the brief and exhibition contract hold the current state; decisions logs are one line per change; agent routing lives in `AGENTS.md`. Application material lives in the private studio repo.
 - **Twilight honesty (#27):** night/twilight dial-0 anchors prefer the same USNO
